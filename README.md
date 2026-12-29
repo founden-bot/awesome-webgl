@@ -128,6 +128,7 @@ Processing Unit (GPU).
 * [WebGL Support Stats](https://webglstats.com/) - Interactive dashboard showing the support for WebGL features in different browsers and devices.
 * [WebGL Texture Tester](http://toji.github.io/texture-tester/) - Attempts to load one of every texture format supported by WebGL, intended to quickly show which formats your browser/device supports.
 * [Web Tracing Framework](http://google.github.io/tracing-framework/index.html) - Set of libraries, tools, and visualizers for the tracing and investigation of complex web applications.
+* [Indie 3D GLB Draco Kit](https://github.com/founden-bot/indie-3d-glb-draco-kit) - Open-source MIT Three.js/WebGL Draco GLB starter kit, Blender 4.x readiness audit add-on, and browser-local GLB Draco compressor.
 
 #### Chrome Specific Tools/Debugger
 
@@ -296,6 +297,7 @@ Processing Unit (GPU).
 * [Speedy Vision](https://github.com/alemart/speedy-vision) - GPU-accelerated Computer Vision library for JavaScript.
 
 ### Particles and Effects
+* [Dinggao UI](https://github.com/VaneAi888/dinggao-ui) - 12 zero-dependency, single-file 60fps WebGL2 liquid glass and Canvas UI micro-interaction components (MIT).
 * [NixieFX](https://github.com/azakhary/nixie-fx) - Particle and VFX runtime for PixiJS and Three.js, authored in a browser-based editor.
 * [Phenomenon](https://github.com/vaneenige/phenomenon) - Very small, low-level WebGL library that provides the essentials to deliver a high performance experience.
 * [textmode.js](https://github.com/humanbydefinition/textmode.js) - Lightweight, framework-agnostic creative coding library for real-time ASCII and textmode graphics using WebGL2.
